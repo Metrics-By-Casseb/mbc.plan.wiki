@@ -1,0 +1,1 @@
+Nesta página será descrito detalhes das releases planejadas para o projeto, expondo suas melhorias.
