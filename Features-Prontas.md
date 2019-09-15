@@ -1,0 +1,1 @@
+Nesta página será descrito todas as funcionalidades já presentes na versão mais estável do projeto.
