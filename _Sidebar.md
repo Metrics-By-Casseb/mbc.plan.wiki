@@ -2,9 +2,9 @@
 
 [- F01 - Dormindo e Acordado?](https://github.com/Metrics-By-Casseb/mbc.plan/wiki/F01-Dormindo-ou-Acordado)
 ***
-**[Releases](https://github.com/Metrics-By-Casseb/mbc.plan/wiki/Releases)**
-***
 **[Arquitetura](https://github.com/Metrics-By-Casseb/mbc.plan/wiki/Arquitetura)**
 ***
 **[Tecnologias](https://github.com/Metrics-By-Casseb/mbc.plan/wiki/Tecnologias)**
+***
+**[Releases](https://github.com/Metrics-By-Casseb/mbc.plan/wiki/Releases)**
 ***
