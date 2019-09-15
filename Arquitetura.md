@@ -1,0 +1,1 @@
+Nesta página será descrito detalhes das arquiteturas planejadas para o projeto, expondo seus detalhes.
