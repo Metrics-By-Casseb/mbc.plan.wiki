@@ -4,3 +4,5 @@
 ***
 **[Arquitetura](https://github.com/Metrics-By-Casseb/mbc.plan/wiki/Arquitetura)**
 ***
+**[Tecnologias](https://github.com/Metrics-By-Casseb/mbc.plan/wiki/Tecnologias)**
+***
