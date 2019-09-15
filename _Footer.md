@@ -1,1 +1,1 @@
-**By Casseb**: [Linkedin](https://www.linkedin.com/in/felipe-casseb/) | [E-mail](maito:felipe.casseb@gmail.com)
+**By Casseb**: [Linkedin](https://www.linkedin.com/in/felipe-casseb/) | [E-mail](mailto:felipe.casseb@gmail.com)
