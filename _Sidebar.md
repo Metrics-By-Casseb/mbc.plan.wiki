@@ -1,6 +1,6 @@
 **[Inicio](https://github.com/Metrics-By-Casseb/mbc.plan/wiki)**
 ***
-**[Features Prontas](https://github.com/Metrics-By-Casseb/mbc.plan/wiki/Features-Prontas)**
+**[Features](https://github.com/Metrics-By-Casseb/mbc.plan/wiki/Features)**
 ***
 **[Releases](https://github.com/Metrics-By-Casseb/mbc.plan/wiki/Releases)**
 ***
