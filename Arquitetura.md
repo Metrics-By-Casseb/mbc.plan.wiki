@@ -11,3 +11,32 @@ A arquitetura proposta envolve microserviços e uma bateria grande de testes dos
 
 Levando em conta os requisitos presentes na [F01](https://github.com/Metrics-By-Casseb/mbc.plan/wiki/F01-Dormindo-ou-Acordado) foi idealizado a seguinte estrutura de microserviços.
 
+![](https://raw.githubusercontent.com/Metrics-By-Casseb/mbc.plan/master/png/Arquitetura-Macro-V1.0.0.png)
+
+### SmartWatch
+
+Para atender o requisito de realizar a entrada dos dados de forma automática, foi escolhido o SmartWatch pois o mesmo reconhece e registra automaticamente o horário inicial e final de sono do usuário, mantendo a confiabilidade do dado.
+
+### MBC Input
+
+Módulo responsável pela coleta dos dados presentes nos respectivos hardwares de origem. Carece de qualquer inteligência em seu processamento, se limitando a somente solicitar as informações e salvar no banco de dados MBC Input DB.
+
+### MBC Input DB
+
+Banco de dados não relacional responsável por armazenar todas as entradas do escopo do MBC de forma pura. Será não relacional exatamente para ser flexível e veloz em seu recebimento.
+
+### MBC Service
+
+Módulo responsável pela limpeza e normalização dos dados, periodicamente ele irá realizar uma consulta no banco MBC Input DB a procura de dados relacionados com as regras de negócio estipuladas limpando e unindo os dados para salvar no MBC DB.
+
+### MBC DB
+
+Banco de dados relacional que irá armazenar os dados prontos para serem lidos pelo MBC Client, mesmo sendo relacional há possibilidade de haver redundância entre os dados para facilitar o uso do MBC Client Service.
+
+### MBC Client Service
+
+Módulo responsável por consultar no banco requisições vindas do MBC View se limitando a tratar seu payload para que o módulo seguinte possa apresentar os dados da forma correta, de forma resumida ele somente realiza o parse das informações para atender multiplos clients.
+
+### MBC View
+
+Módulo responsável por apresentar os dados ao usuário final, composto somente por linguagens clients como Angular, React ou Kotlin para mobile.
