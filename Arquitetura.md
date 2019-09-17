@@ -49,7 +49,7 @@ A proposta é usar um arduino que, de forma resumida, irá captar a cor da lâmp
 
 Abaixo Diagrama da arquitetura Macro atualizada.
 
-()[https://raw.githubusercontent.com/Metrics-By-Casseb/mbc.plan/master/png/Arquitetura-Macro-V1.1.0.png]
+![](https://raw.githubusercontent.com/Metrics-By-Casseb/mbc.plan/master/png/Arquitetura-Macro-V1.1.0.png)
 
 ### AMDC
 
