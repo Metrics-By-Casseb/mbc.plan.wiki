@@ -9,7 +9,6 @@ Feature responsável por salvar e apresentar, de forma organizada, a duração d
 | dat_initial         | dat_final           | duration | target_day |
 | ------------------- | ------------------- | -------- | ---------- |
 | 2019-10-15 00:30:00 | 2019-10-15 07:45:00 | 07:15:00 | 2019-10-15 |
-| 2019-10-16 00:30:00 | 2019-10-16 07:45:00 | 07:15:00 | 2019-10-16 |
 
 * O modo de inserção do registro deve ser automatizado, não havendo necessidade do usuário inserir manualmente a hora inicial e final do sono.
 
