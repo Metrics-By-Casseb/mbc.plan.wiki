@@ -40,3 +40,17 @@ Módulo responsável por consultar no banco requisições vindas do MBC View se 
 ### MBC View
 
 Módulo responsável por apresentar os dados ao usuário final, composto somente por linguagens clients como Angular, React ou Kotlin para mobile.
+
+## Mudanças devido a adição da F02
+
+Para atender a [F02](https://github.com/Metrics-By-Casseb/mbc.plan/wiki/F02---Trabalhando-ou-se-divertindo) há necessidade de adicionar um novo item de inserção de valores no input.
+
+A proposta é usar um arduino que, de forma resumida, irá captar a cor da lâmpada já presente no escritório para saber se o usuário está trabalhando ou não.
+
+Abaixo Diagrama da arquitetura Macro atualizada.
+
+()[]
+
+### AMDC
+
+Para atender o requisito de inserção automática será adicionado ao escopo a sigla AMDC (Arduino Magnético para Detecção de Cores) para atender atualmente, de forma simples, se a lâmpada do escritório está acessa ou apagada e, em features futuras, incrementar ações diferentes baseado na cor da lâmpada.
