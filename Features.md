@@ -13,3 +13,4 @@ Uma feature possui a opção Implementado com check quando ela já estiver em pr
 | Código da Feature | Breve Descrição       | Planejado? | Implementado? | Mais detalhes |
 | ----------------- | --------------------- | ---------- | ------------- | ------------- |
 | F01 | Dormindo ou Acordado? | <ul><li>- [ ] </li><ul> | <ul><li>- [ ] </li><ul> | [Clique Aqui](https://github.com/Metrics-By-Casseb/mbc.plan/wiki/F01-Dormindo-ou-Acordado) |
+| F02 | Trabalho ou Lazer? | <ul><li>- [ ] </li><ul> | <ul><li>- [ ] </li><ul> | [Clique Aqui](https://github.com/Metrics-By-Casseb/mbc.plan/wiki/F02---Trabalhando-ou-se-divertindo) |
