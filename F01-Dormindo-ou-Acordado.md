@@ -8,8 +8,8 @@ Feature responsável por salvar e apresentar, de forma organizada, a duração d
 
 | dat_initial         | dat_final           | duration | target_day |
 | ------------------- | ------------------- | -------- | ---------- |
-| 2019-10-02 00:30:25 | 2019-10-02 07:45:47 | 07:15:22 | 2019-10-02 |
-| 2019-10-03 01:27:31 | 2019-10-03 07:50:50 | 06:23:19 | 2019-10-03 |
+| 2019-10-02 00:30:00 | 2019-10-02 07:45:00 | 07:15:00 | 2019-10-02 |
+| 2019-10-03 00:30:00 | 2019-10-03 07:45:00 | 07:15:00 | 2019-10-03 |
 
 * O modo de inserção do registro deve ser automatizado, não havendo necessidade do usuário inserir manualmente a hora inicial e final do sono.
 
@@ -17,7 +17,9 @@ Feature responsável por salvar e apresentar, de forma organizada, a duração d
 
 | dat_initial         | dat_final           | duration | target_day |
 | ------------------- | ------------------- | -------- | ---------- |
-| 2019-10-02 07:45:48 | 2019-10-03 01:27:30 | 17:42:18 | 2019-10-02 |
+| 2019-10-02 00:00:00 | 2019-10-02 00:30:00 | 00:30:00 | 2019-10-02 |
+| 2019-10-02 07:45:00 | 2019-10-02 23:59:59 | 16:14:59 | 2019-10-02 |
+| 2019-10-03 00:00:00 | 2019-10-03 00:30:00 | 00:30:00 | 2019-10-03 |
 
 * A apresentação deve ser feita via dashboard com um gráfico de pizza apresentando um gráfico por dia, comparando o tempo acordado com o dormindo, sendo possível acessar online necessitando autenticação.
 
