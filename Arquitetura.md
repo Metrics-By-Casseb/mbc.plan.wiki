@@ -51,6 +51,6 @@ Abaixo Diagrama da arquitetura Macro atualizada.
 
 ![](https://raw.githubusercontent.com/Metrics-By-Casseb/mbc.plan/master/png/Arquitetura-Macro-V1.1.0.png)
 
-### AMDC
+### [AMDC](https://github.com/Metrics-By-Casseb/mbc.plan/wiki/AMDC)
 
 Para atender o requisito de inserção automática será adicionado ao escopo a sigla AMDC (Arduino Magnético para Detecção de Cores) para atender atualmente, de forma simples, se a lâmpada do escritório está acessa ou apagada e, em features futuras, incrementar ações diferentes baseado na cor da lâmpada.
