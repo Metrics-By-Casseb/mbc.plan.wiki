@@ -8,3 +8,7 @@ O intuito de utilizar um smartwatch está em seu poder de realizar uma seria de 
 
 Será necessário um estudo apurado sobre como captar o máximo de informações do smartwatch via sistema, (rest ou alguma outra forma de captação) para que o MBC Input possa fazer o trabalho de persistir no banco de dar andamento as métricas.
 
+## Hardware
+
+O disposivo em questão é o [Samsung Galaxy Watch Active](https://www.youtube.com/watch?v=rr4DzXTgco0).
+
