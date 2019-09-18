@@ -13,7 +13,7 @@ Levando em conta os requisitos presentes na [F01](https://github.com/Metrics-By-
 
 ![](https://raw.githubusercontent.com/Metrics-By-Casseb/mbc.plan/master/png/Arquitetura-Macro-V1.0.0.png)
 
-### SmartWatch
+### [SmartWatch](https://github.com/Metrics-By-Casseb/mbc.plan/wiki/SmartWatch)
 
 Para atender o requisito de realizar a entrada dos dados de forma automática, foi escolhido o SmartWatch pois o mesmo reconhece e registra automaticamente o horário inicial e final de sono do usuário, mantendo a confiabilidade do dado.
 
