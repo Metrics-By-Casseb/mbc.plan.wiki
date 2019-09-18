@@ -6,6 +6,7 @@
 **[Arquitetura](https://github.com/Metrics-By-Casseb/mbc.plan/wiki/Arquitetura)**
 
 * [AMDC](https://github.com/Metrics-By-Casseb/mbc.plan/wiki/AMDC)
+* [SmartWatch](https://github.com/Metrics-By-Casseb/mbc.plan/wiki/SmartWatch)
 ***
 **[Tecnologias](https://github.com/Metrics-By-Casseb/mbc.plan/wiki/Tecnologias)**
 ***
