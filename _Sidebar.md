@@ -4,6 +4,8 @@
 * [F02:Trabalho ou Lazer?](https://github.com/Metrics-By-Casseb/mbc.plan/wiki/F02---Trabalhando-ou-se-divertindo)
 ***
 **[Arquitetura](https://github.com/Metrics-By-Casseb/mbc.plan/wiki/Arquitetura)**
+
+* [AMDC](https://github.com/Metrics-By-Casseb/mbc.plan/wiki/AMDC)
 ***
 **[Tecnologias](https://github.com/Metrics-By-Casseb/mbc.plan/wiki/Tecnologias)**
 ***
