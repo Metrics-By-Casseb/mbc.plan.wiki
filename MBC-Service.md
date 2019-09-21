@@ -33,7 +33,8 @@ Seu resultado final deve ser o seguinte:
  "dat_initial" : "2019-10-15 00:30:00",
  "dat_final" : "2019-10-15 07:45:00",
  "duration" : "07:15:00",
- "target_day" : "2019-10-15"
+ "target_day" : "2019-10-15",
+ "status" : "Dormindo"
 }
 ~~~
 
@@ -64,7 +65,7 @@ Já com as durações e horários de sono, o horário acordado deverá ser exata
  "dat_final" : "2019-10-15 00:00:00",
  "duration" : "07:15:00",
  "target_day" : "2019-10-15",
- "status" : "Dormindo"
+ "status" : "Acordado"
 }
 ~~~
 
