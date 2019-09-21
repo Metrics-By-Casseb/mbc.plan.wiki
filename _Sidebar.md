@@ -9,6 +9,7 @@
 * [SmartWatch](https://github.com/Metrics-By-Casseb/mbc.plan/wiki/SmartWatch)
 * [MBC Input](https://github.com/Metrics-By-Casseb/mbc.plan/wiki/MBC-Input)
 * [MBC Service](https://github.com/Metrics-By-Casseb/mbc.plan/wiki/MBC-Service)
+* [MBC Dashboard](https://github.com/Metrics-By-Casseb/mbc.plan/wiki/MBC-Dashboard)
 ***
 **[Tecnologias](https://github.com/Metrics-By-Casseb/mbc.plan/wiki/Tecnologias)**
 ***
