@@ -32,4 +32,13 @@ Esta comunicação é realizada de forma manual, utilizando o aplicativo DriveSy
 
 Parece estranho uma atividade que só salva os arquivos, mas este fluxo faz sentido levando em conta que o MBC Input terá como responsabilidade a captação dos arquivos do google drive e salvar no banco de dados, por isso manter salvo no drive já basta para iniciar o processamento.
 
+## Mudança de Rumo
+
+Após reflexões, constatei que seria muito trabalhoso e fruntante ficar integrando tantos serviços ao mesmo tempo, por isso foi feito uma mudança total na abordagem.
+
+Decidi desenvolver diretamente para o Smartwatch utilizando o material fornecido pelo [Tizen](https://developer.tizen.org/development/guides/web-application), lá é possível adquirir muitos exemplos e um passo a passo detalhado de como desenvolver, abaixo irei adicionar dois link que serão utilizados para este novo app.
+
+* Com o [Human Activity Monitor](https://developer.tizen.org/development/guides/web-application/sensors/human-activity-monitor) posso saber quando o usuário dormiu e acordou.
+* Com o [XML Http Request](https://developer.tizen.org/development/guides/web-application/w3chtml5supplementary-features/communication/xmlhttprequest) é possível realizar um post para o MBC Input indicando que o usuáiro dormiu ou acordou.
+
 
