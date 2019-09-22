@@ -38,7 +38,7 @@ Após reflexões, constatei que seria muito trabalhoso e frustrante ficar integr
 
 Decidi desenvolver diretamente para o Smartwatch utilizando o material fornecido pelo [Tizen](https://developer.tizen.org/development/guides/web-application), lá é possível adquirir muitos exemplos e um passo a passo detalhado de como desenvolver, abaixo irei adicionar dois link que serão utilizados para este novo app.
 
-* Com o [Human Activity Monitor](https://developer.tizen.org/development/guides/web-application/sensors/human-activity-monitor) posso saber quando o usuário dormiu e acordou.
+* Com o [Human Activity Monitor](https://developer.tizen.org/development/guides/web-application/sensors/human-activity-monitor#sleep_monitor) posso saber quando o usuário dormiu e acordou.
 * Com o [XML Http Request](https://developer.tizen.org/development/guides/web-application/w3chtml5supplementary-features/communication/xmlhttprequest) é possível realizar um post para o MBC Input indicando que o usuáiro dormiu ou acordou.
 
 
