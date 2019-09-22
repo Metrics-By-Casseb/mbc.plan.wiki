@@ -14,7 +14,7 @@ O disposivo em questão é o [Samsung Galaxy Watch Active](https://www.youtube.c
 
 Abaixo mostro um desenho representando o fluxo completo para a disponibilidade dos dados.
 
-![](https://raw.githubusercontent.com/Metrics-By-Casseb/mbc.plan/master/png/Arquitetura_Smartwatch_01.png)
+![](https://raw.githubusercontent.com/Metrics-By-Casseb/mbc.plan/master/png/Arquitetura-Smartwatch-01.png)
 
 ### Item 1 - Comunicação SmartWatch X Samsung Health
 
@@ -41,4 +41,4 @@ Decidi desenvolver diretamente para o Smartwatch utilizando o material fornecido
 * Com o [Human Activity Monitor](https://developer.tizen.org/development/guides/web-application/sensors/human-activity-monitor#sleep_monitor) posso saber quando o usuário dormiu e acordou.
 * Com o [XML Http Request](https://developer.tizen.org/development/guides/web-application/w3chtml5supplementary-features/communication/xmlhttprequest) é possível realizar um post para o MBC Input indicando que o usuáiro dormiu ou acordou.
 
-
+![](https://raw.githubusercontent.com/Metrics-By-Casseb/mbc.plan/master/png/Arquitetura-Smartwatch-02.png)
