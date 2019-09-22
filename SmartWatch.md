@@ -34,7 +34,7 @@ Parece estranho uma atividade que só salva os arquivos, mas este fluxo faz sent
 
 ## Mudança de Rumo
 
-Após reflexões, constatei que seria muito trabalhoso e fruntante ficar integrando tantos serviços ao mesmo tempo, por isso foi feito uma mudança total na abordagem.
+Após reflexões, constatei que seria muito trabalhoso e frustrante ficar integrando tantos serviços ao mesmo tempo, por isso foi feito uma mudança total na abordagem.
 
 Decidi desenvolver diretamente para o Smartwatch utilizando o material fornecido pelo [Tizen](https://developer.tizen.org/development/guides/web-application), lá é possível adquirir muitos exemplos e um passo a passo detalhado de como desenvolver, abaixo irei adicionar dois link que serão utilizados para este novo app.
 
