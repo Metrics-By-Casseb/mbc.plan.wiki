@@ -27,6 +27,26 @@ MBC Input deverá salvar os seguintes dados no banco de dados:
 
 Repare que há mais dados do que o necessário, na teoria somente os dois últimos campos serão necessário para que o MBC Service possa realizar sua análise, mas será mais seguro manter salvo para futuras métricas diferentes, analises de inconsistências ou mesmo para fins didáticos.
 
+### Mudança de Rumo
+
+Com atualizações na arquitetura do SmartWatch, a entrada de dados será feita de forma diferente.
+
+O próprio SmartWatch irá realizar um post para o MBC Input informando somente a palavra "dormindo" ou "acordado", será responsabilidade do MBC Input inserir a informação informando a hora que recebeu gravando da seguinte forma.
+
+~~~json
+{
+ "status" : "dormindo",
+ "time" : "2019-10-15 01:05:27"
+}
+~~~
+
+~~~json
+{
+ "status" : "acordado",
+ "time" : "2019-10-15 07:05:27"
+}
+~~~
+
 ## Comportamentos para a F02
 
 Os dados serão adquiridos via get, sendo que o próprio AMDC irá deixa-lo disponível.
